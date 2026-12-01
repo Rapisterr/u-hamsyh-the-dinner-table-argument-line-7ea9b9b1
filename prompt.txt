@@ -1,0 +1,1 @@
+Agents write one plain-text sentence, a single line, giving an unpopular food opinion that could spark an argument at any dinner table.
